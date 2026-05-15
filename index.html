@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NOUVLE CHANJMAN | STOP VIOLENCE</title>
+    <title>NOUVLE CHANJMAN | STOP VIOLENCE SCOLAIRE EN HAITI</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
@@ -15,7 +16,6 @@
             font-family: 'Inter', sans-serif;
         }
 
-        /* Effet Tampon FUERA style */
         .stamp-effect {
             border: 8px solid #ff0000;
             color: #ff0000;
@@ -39,7 +39,6 @@
         .text-red-primary { color: #ff0000; }
         .bg-red-primary { background-color: #ff0000; }
         
-        /* Bouton style premium */
         .btn-red {
             background-color: #ff0000;
             color: white;
@@ -47,6 +46,8 @@
             text-transform: uppercase;
             transition: all 0.3s;
             box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+            display: block;
+            text-align: center;
         }
         .btn-red:hover {
             background-color: #cc0000;
@@ -65,89 +66,122 @@
             background: linear-gradient(90deg, #990000, #ff0000);
             width: 85%;
         }
+
+        /* Styles pour l'intégration des pubs */
+        .ad-container {
+            margin: 20px 0;
+            padding: 10px;
+            background: #111;
+            border-radius: 8px;
+            min-height: 100px;
+            text-align: center;
+        }
     </style>
 </head>
 <body>
 
+    <!-- Header -->
     <nav class="p-5 border-b border-white/10 flex justify-between items-center bg-black">
-        <div class="text-2xl font-black tracking-tighter">NOUVLE <span class="text-red-primary italic">CHANJMAN</span></div>
+        <div class="text-2xl font-black tracking-tighter uppercase italic">NOUVLE <span class="text-red-primary">CHANJMAN</span></div>
         <div class="hidden md:flex gap-6 text-xs font-bold uppercase tracking-widest text-gray-400">
-            <a href="#" class="hover:text-white">Home</a>
-            <a href="#" class="hover:text-white">Blog</a>
-            <a href="#" class="hover:text-white">Contact</a>
+            <a href="#" class="hover:text-white">Accueil</a>
+            <a href="#petition" class="hover:text-white">Pétition</a>
+            <a href="#membership" class="hover:text-white">Membres</a>
         </div>
     </nav>
 
+    <!-- Hero Section -->
     <main class="max-w-4xl mx-auto px-4 py-10">
-        <h2 class="text-center text-4xl md:text-6xl font-black mb-8 uppercase italic">
-            STOP <span class="text-red-primary">L'ABUS</span>
+        <h2 class="text-center text-4xl md:text-6xl font-black mb-8 uppercase italic tracking-tighter">
+            STOP <span class="text-red-primary">L'ABUS</span> SCOLAIRE
         </h2>
 
-        <div class="relative mb-10 group">
-            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200" 
-                 alt="Image Impact" 
-                 class="w-full rounded-lg grayscale hover:grayscale-0 transition duration-700">
+        <!-- Image Principale avec Effet Tampon -->
+        <div class="relative mb-10 group rounded-2xl overflow-hidden border-2 border-white/5">
+            <img src="https://i.ibb.co/4nv7BpvF/57393.webp" 
+                 alt="Image Impact Violence Scolaire" 
+                 class="w-full grayscale hover:grayscale-0 transition duration-700 object-cover">
             <div class="stamp-effect italic">BANNIR !</div>
-            <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black to-transparent">
-                <p class="text-lg font-bold">"L'éducation ne doit pas verser de sang."</p>
+            <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black via-black/60 to-transparent">
+                <p class="text-xl font-bold uppercase tracking-wide">"L'éducation ne doit pas verser de sang."</p>
             </div>
         </div>
 
-        <div class="border-l-4 border-red-primary p-6 bg-white/5 mb-10">
-            <p class="text-gray-300 text-lg leading-relaxed">
-                Haïtiens, faites entendre votre voix. Si vous pensez que le système éducatif doit évoluer et supprimer définitivement le fouet, signez cette pétition nationale.
+        <!-- Description -->
+        <div class="border-l-4 border-red-primary p-6 bg-white/5 mb-10 rounded-r-xl">
+            <p class="text-gray-300 text-lg leading-relaxed font-medium">
+                Haïtiens, faites entendre votre voix. Si vous pensez que le système éducatif doit évoluer et supprimer définitivement le fouet, signez cette pétition nationale. <span class="text-white font-bold italic">Chaque voix compte.</span>
             </p>
         </div>
 
-        <div class="bg-card p-10 rounded-2xl mb-6">
-            <div class="text-6xl md:text-8xl font-black mb-2 tracking-tighter">42,854,265</div>
-            <div class="text-gray-400 font-bold uppercase tracking-widest mb-6">Haïtiens Engagés</div>
+        <!-- Section Pub Haut -->
+        <div class="ad-container">
+            <div id="container-623647ad2d51b4896cf878366ccdd192"></div>
+        </div>
+
+        <!-- Compteur Géant -->
+        <div class="bg-card p-10 rounded-2xl mb-6 text-center border-b-4 border-red-primary">
+            <div class="text-6xl md:text-8xl font-black mb-2 tracking-tighter">33,647,223</div>
+            <div class="text-gray-400 font-bold uppercase tracking-widest mb-6">Voix récoltées pour le changement</div>
             
             <div class="progress-bar mb-2">
                 <div class="progress-fill"></div>
             </div>
             <div class="flex justify-between text-xs font-bold text-red-primary uppercase">
-                <span>Objectif: 50,000,000</span>
+                <span>Objectif: 5000000</span>
                 <span>85% Atteint</span>
             </div>
         </div>
 
-        <button class="w-full btn-red py-6 rounded-xl text-2xl mb-12">
-            Signer la Pétition <i class="fas fa-pen-nib ml-2"></i>
-        </button>
+        <!-- Smart Link Bouton Signature -->
+        <a href="https://penguinsincequalify.com/nufpmjf9p?key=ccb11eb213ac9ab340b5f59e0c1042ea" target="_blank" class="w-full btn-red py-6 rounded-xl text-2xl mb-12 uppercase italic">
+            Je donne ma voix maintenant <i class="fas fa-hand-pointer ml-2"></i>
+        </a>
 
-        <div class="bg-card p-8 rounded-2xl mb-6 relative overflow-hidden">
-            <div class="absolute top-0 right-0 p-2 bg-red-primary text-[10px] font-bold uppercase">Urgent</div>
-            <h3 class="text-2xl font-black mb-2 uppercase tracking-tight">Soutenir la Campagne Financière</h3>
-            <p class="text-gray-400 text-sm mb-6">Aidez-nous à payer les campagnes radio et les avocats pour les enfants victimes.</p>
-            <a href="https://gofundme.com" target="_blank" class="block w-full border border-red-primary text-red-primary text-center py-4 rounded-lg font-bold hover:bg-red-primary hover:text-white transition">
-                FAIRE UN DON SUR GOFUNDME
+        <!-- Instagram Section (Remplace GoFundMe) -->
+        <div class="bg-card p-8 rounded-2xl mb-6 relative overflow-hidden border-t-4 border-pink-600">
+            <div class="flex items-center gap-4 mb-4">
+                <div class="w-12 h-12 bg-gradient-to-tr from-yellow-400 via-red-500 to-purple-600 rounded-xl flex items-center justify-center text-2xl">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <h3 class="text-2xl font-black uppercase tracking-tight">Rejoignez-nous</h3>
+            </div>
+            <p class="text-gray-400 text-sm mb-6">Suivez l'évolution du mouvement en direct et découvrez nos actions sur le terrain.</p>
+            <a href="https://instagram.com/nvcfondation" target="_blank" class="block w-full border-2 border-white/20 text-white text-center py-4 rounded-lg font-bold hover:bg-white hover:text-black transition uppercase tracking-widest">
+                Suivre @nvcfondation
             </a>
         </div>
 
-        <div class="bg-card p-8 rounded-2xl mb-6 border-l-4 border-yellow-500">
-            <span class="text-[10px] text-yellow-500 font-bold uppercase">Partenaire Officiel</span>
-            <h3 class="text-xl font-bold mb-4 uppercase italic">Devenez membre du mouvement</h3>
-            <p class="text-gray-400 text-sm mb-6">Recevez un badge virtuel et participez aux assemblées citoyennes.</p>
-            <button class="w-full bg-white text-black py-4 rounded-lg font-black uppercase text-sm">
+        <!-- Affiliate / Pub Bas -->
+        <div class="bg-card p-8 rounded-2xl mb-12 border-l-4 border-red-primary">
+            <span class="text-[10px] text-gray-500 font-bold uppercase">Annonce / Partenariat</span>
+            <div class="mt-4">
+                <script async="async" data-cfasync="false" src="https://penguinsincequalify.com/623647ad2d51b4896cf878366ccdd192/invoke.js"></script>
+            </div>
+        </div>
+
+        <!-- Membres Section -->
+        <div id="membership" class="bg-slate-900 p-8 rounded-2xl mb-12 border border-white/5">
+            <h3 class="text-xl font-bold mb-4 uppercase italic">Devenir membre du mouvement</h3>
+            <p class="text-gray-400 text-sm mb-6 font-medium">Rejoignez notre réseau de surveillants scolaires et d'ambassadeurs dans chaque commune d'Haïti.</p>
+            <button class="w-full bg-white text-black py-4 rounded-lg font-black uppercase text-sm hover:invert transition">
                 Devenir Membre Actif →
             </button>
         </div>
 
-        <div class="mt-12 text-center">
-            <p class="text-[10px] text-gray-600 uppercase mb-4 tracking-[0.3em]">Publicité / Partenaires</p>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 grayscale opacity-50">
-                <div class="bg-card p-4 h-20 flex items-center justify-center font-bold">LOGO 1</div>
-                <div class="bg-card p-4 h-20 flex items-center justify-center font-bold">LOGO 2</div>
-                <div class="bg-card p-4 h-20 flex items-center justify-center font-bold">LOGO 3</div>
-                <div class="bg-card p-4 h-20 flex items-center justify-center font-bold">LOGO 4</div>
-            </div>
-        </div>
-
     </main>
 
-    <footer class="py-10 border-t border-white/10 mt-20 text-center text-gray-600 text-xs uppercase tracking-widest">
-        &copy; 2026 Nouvle Chanjman Movement | Privacy Policy | Terms
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/10 bg-black text-center">
+        <div class="text-xl font-black text-red-primary mb-4 uppercase italic">Nouvle Chanjman</div>
+        <p class="text-gray-500 text-[10px] uppercase tracking-[0.4em] mb-8">Pour une éducation basée sur le respect</p>
+        
+        <!-- Script additionnel -->
+        <script src="https://penguinsincequalify.com/13/4b/19/134b1970caa33d9d8228aebf165e4d10.js"></script>
+        
+        <div class="text-[9px] uppercase tracking-widest text-gray-700">
+            &copy; 2026 NVC Foundation | Privacy | Terms
+        </div>
     </footer>
 
 </body>
