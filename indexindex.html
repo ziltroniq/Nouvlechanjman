@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOUVLE CHANJMAN | STOP VIOLENCE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        
+        body { 
+            background-color: #0a0a0a; 
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Effet Tampon FUERA style */
+        .stamp-effect {
+            border: 8px solid #ff0000;
+            color: #ff0000;
+            font-weight: 900;
+            text-transform: uppercase;
+            padding: 10px 20px;
+            display: inline-block;
+            transform: rotate(-15deg);
+            filter: drop-shadow(0 0 10px rgba(255,0,0,0.5));
+            border-radius: 4px;
+            font-size: 2.5rem;
+            position: absolute;
+            top: 40%;
+            left: 10%;
+            background: rgba(0,0,0,0.2);
+            backdrop-filter: blur(2px);
+            pointer-events: none;
+        }
+
+        .bg-card { background-color: #161616; border: 1px solid #262626; }
+        .text-red-primary { color: #ff0000; }
+        .bg-red-primary { background-color: #ff0000; }
+        
+        /* Bouton style premium */
+        .btn-red {
+            background-color: #ff0000;
+            color: white;
+            font-weight: 800;
+            text-transform: uppercase;
+            transition: all 0.3s;
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+        }
+        .btn-red:hover {
+            background-color: #cc0000;
+            transform: scale(1.02);
+            box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
+        }
+
+        .progress-bar {
+            height: 12px;
+            background: #262626;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #990000, #ff0000);
+            width: 85%;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="p-5 border-b border-white/10 flex justify-between items-center bg-black">
+        <div class="text-2xl font-black tracking-tighter">NOUVLE <span class="text-red-primary italic">CHANJMAN</span></div>
+        <div class="hidden md:flex gap-6 text-xs font-bold uppercase tracking-widest text-gray-400">
+            <a href="#" class="hover:text-white">Home</a>
+            <a href="#" class="hover:text-white">Blog</a>
+            <a href="#" class="hover:text-white">Contact</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-4 py-10">
+        <h2 class="text-center text-4xl md:text-6xl font-black mb-8 uppercase italic">
+            STOP <span class="text-red-primary">L'ABUS</span>
+        </h2>
+
+        <div class="relative mb-10 group">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200" 
+                 alt="Image Impact" 
+                 class="w-full rounded-lg grayscale hover:grayscale-0 transition duration-700">
+            <div class="stamp-effect italic">BANNIR !</div>
+            <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black to-transparent">
+                <p class="text-lg font-bold">"L'éducation ne doit pas verser de sang."</p>
+            </div>
+        </div>
+
+        <div class="border-l-4 border-red-primary p-6 bg-white/5 mb-10">
+            <p class="text-gray-300 text-lg leading-relaxed">
+                Haïtiens, faites entendre votre voix. Si vous pensez que le système éducatif doit évoluer et supprimer définitivement le fouet, signez cette pétition nationale.
+            </p>
+        </div>
+
+        <div class="bg-card p-10 rounded-2xl mb-6">
+            <div class="text-6xl md:text-8xl font-black mb-2 tracking-tighter">42,854,265</div>
+            <div class="text-gray-400 font-bold uppercase tracking-widest mb-6">Haïtiens Engagés</div>
+            
+            <div class="progress-bar mb-2">
+                <div class="progress-fill"></div>
+            </div>
+            <div class="flex justify-between text-xs font-bold text-red-primary uppercase">
+                <span>Objectif: 50,000,000</span>
+                <span>85% Atteint</span>
+            </div>
+        </div>
+
+        <button class="w-full btn-red py-6 rounded-xl text-2xl mb-12">
+            Signer la Pétition <i class="fas fa-pen-nib ml-2"></i>
+        </button>
+
+        <div class="bg-card p-8 rounded-2xl mb-6 relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-2 bg-red-primary text-[10px] font-bold uppercase">Urgent</div>
+            <h3 class="text-2xl font-black mb-2 uppercase tracking-tight">Soutenir la Campagne Financière</h3>
+            <p class="text-gray-400 text-sm mb-6">Aidez-nous à payer les campagnes radio et les avocats pour les enfants victimes.</p>
+            <a href="https://gofundme.com" target="_blank" class="block w-full border border-red-primary text-red-primary text-center py-4 rounded-lg font-bold hover:bg-red-primary hover:text-white transition">
+                FAIRE UN DON SUR GOFUNDME
+            </a>
+        </div>
+
+        <div class="bg-card p-8 rounded-2xl mb-6 border-l-4 border-yellow-500">
+            <span class="text-[10px] text-yellow-500 font-bold uppercase">Partenaire Officiel</span>
+            <h3 class="text-xl font-bold mb-4 uppercase italic">Devenez membre du mouvement</h3>
+            <p class="text-gray-400 text-sm mb-6">Recevez un badge virtuel et participez aux assemblées citoyennes.</p>
+            <button class="w-full bg-white text-black py-4 rounded-lg font-black uppercase text-sm">
+                Devenir Membre Actif →
+            </button>
+        </div>
+
+        <div class="mt-12 text-center">
+            <p class="text-[10px] text-gray-600 uppercase mb-4 tracking-[0.3em]">Publicité / Partenaires</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 grayscale opacity-50">
+                <div class="bg-card p-4 h-20 flex items-center justify-center font-bold">LOGO 1</div>
+                <div class="bg-card p-4 h-20 flex items-center justify-center font-bold">LOGO 2</div>
+                <div class="bg-card p-4 h-20 flex items-center justify-center font-bold">LOGO 3</div>
+                <div class="bg-card p-4 h-20 flex items-center justify-center font-bold">LOGO 4</div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="py-10 border-t border-white/10 mt-20 text-center text-gray-600 text-xs uppercase tracking-widest">
+        &copy; 2026 Nouvle Chanjman Movement | Privacy Policy | Terms
+    </footer>
+
+</body>
+</html>
